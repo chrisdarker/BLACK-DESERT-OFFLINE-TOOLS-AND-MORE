@@ -1,0 +1,7 @@
+# Papu — Black Desert SA en inglés
+
+Instalador no oficial para poner los textos de Black Desert Sudamérica en inglés. Descarga los archivos de idioma vigentes de Pearl Abyss, aplica el cambio a la opción **Español** y guarda una copia del archivo anterior. Algunos productos exclusivos de la Tienda de Perlas pueden seguir en español.
+
+Después de cada parche, deja que el launcher termine de actualizar, cierra el juego y el launcher, y ejecuta el instalador. Al entrar al juego, selecciona **Español**.
+
+Si Black Desert está instalado en otra carpeta, ejecuta el EXE con `--install "RUTA_DEL_JUEGO"`.
