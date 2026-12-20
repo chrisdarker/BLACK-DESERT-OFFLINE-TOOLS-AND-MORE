@@ -21,6 +21,20 @@ Choose a tool, extract its ZIP and open the single file inside.
 
 [Pesca · Fishing](#fishing) · [Ítems · Crafting](#crafting) · [Prefijos · Prefixes](#prefixes) · [Español / Português → English](#english) · [SHA-256](docs/SHA256SUMS.txt)
 
+### Sobre Papu · About Papu
+
+**ES · Inventario actualizado el 20 de diciembre de 2026**
+
+Hice estas herramientas para mí. Quería tener el mapa de pesca, las recetas y la información de los objetos a mano, todo organizado en mi PC, sin tener que abrir una página web cada vez que juego. Las comparto por si también les sirven.
+
+Trataré de actualizarlas cuando haga falta. Por lo general, dejo fuera los objetos de eventos temporales. Gracias a [BDOLytics](https://bdolytics.com/) y [Garmoth](https://garmoth.com/) por ayudarme a comprobar los datos y completar la información de muchos objetos.
+
+**EN · Item catalog updated December 20, 2026**
+
+I built these tools for myself. I wanted my fishing map, recipes and item info organized and easy to find on my PC without opening a website every time I play. I’m sharing them in case they come in handy for you too.
+
+I’ll try to keep them updated as needed. I usually leave out limited-time event items. Thanks to [BDOLytics](https://bdolytics.com/) and [Garmoth](https://garmoth.com/) for the resources I used to cross-check the data and fill in missing item details.
+
 <a id="fishing"></a>
 ## Papu Pesca · OFFLINE
 
