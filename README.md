@@ -9,20 +9,22 @@ Choose a tool, extract its ZIP and open the single file inside.
 
 | | Herramienta · Tool | Idioma · Language | Descargar · Download | Código · Source |
 |:--:|:--|:--|:--:|:--:|
-| <img src="docs/papu-Pesca.png" width="46" alt=""> | **Pesca · Fishing** | ES / EN / PT | **[⬇ ZIP · 233 MiB](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Pesca.zip)** | [Source ZIP](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Pesca-Source.zip) |
-| <img src="docs/papu-Items.png" width="46" alt=""> | **Ítems · Crafting** | ES / EN / PT | **[⬇ ZIP · 110 MiB](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Items.zip)** | [Source ZIP](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Items-Source.zip) |
+| <img src="docs/papu-Pesca.png" width="46" alt=""> | **Papu Pesca · OFFLINE**<br>Fishing map | ES / EN / PT | **[⬇ ZIP · 233 MiB](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Pesca.zip)** | [Source ZIP](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Pesca-Source.zip) |
+| <img src="docs/papu-Items.png" width="46" alt=""> | **Papu Ítems · OFFLINE**<br>Crafting tree | ES / EN / PT | **[⬇ ZIP · 110 MiB](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Items.zip)** | [Source ZIP](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Items-Source.zip) |
 | <img src="docs/papu-Prefijos-ES.png" width="46" alt=""> | **Prefijos · Español latino** | Español + etiquetas | **[⬇ ZIP · 40 MiB](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Prefijos-ES.zip)** | [Source ZIP](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Prefijos-ES-Source.zip) |
 | <img src="docs/papu-Prefijos-EN.png" width="46" alt=""> | **Prefijos · English** | English + tags | **[⬇ ZIP · 40 MiB](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Prefijos-EN.zip)** | [Source ZIP](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Prefijos-EN-Source.zip) |
 | <img src="docs/papu-Prefijos-PT.png" width="46" alt=""> | **Prefijos · Português** | Português + etiquetas | **[⬇ ZIP · 40 MiB](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Prefijos-PT.zip)** | [Source ZIP](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Prefijos-PT-Source.zip) |
 | <img src="docs/papu-Ingles-Simple.png" width="46" alt=""> | **Inglés simple · Plain English** | Sin prefijos / No tags | **[⬇ ZIP · 40 MiB](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Ingles-Simple.zip)** | [Source ZIP](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Ingles-Simple-Source.zip) |
 
-**Pesca e Ítems** funcionan sin conexión y se abren fuera del juego. **Prefijos e Inglés simple** son instaladores opcionales para Black Desert SA que modifican archivos del cliente.  
-**Fishing and Crafting** run offline as standalone apps. **Prefixes and Plain English** are optional Black Desert SA installers that modify game files.
+**Papu Pesca y Papu Ítems son apps independientes. Una vez descargadas, funcionan sin Internet y sin abrir el juego.** **Prefijos e Inglés simple** son instaladores opcionales para Black Desert SA que modifican archivos del cliente.  
+**Papu Fishing and Papu Items are standalone apps. Once downloaded, they work without an Internet connection or the game running.** **Prefixes and Plain English** are optional Black Desert SA installers that modify game files.
 
 [Pesca · Fishing](#fishing) · [Ítems · Crafting](#crafting) · [Prefijos · Prefixes](#prefixes) · [Español / Português → English](#english) · [SHA-256](docs/SHA256SUMS.txt)
 
 <a id="fishing"></a>
-## Papu Pesca · Fishing map
+## Papu Pesca · OFFLINE
+
+**Mapa de pesca sin Internet · Offline fishing map**
 
 Busca un pez a la izquierda para ver dónde pescarlo. Selecciona una zona del mapa para consultar las capturas posibles y si necesitas caña o arpón. Los marcadores de cardúmenes indican lugares posibles. Las apariciones y las probabilidades son orientativas.
 
@@ -31,7 +33,9 @@ Search for a fish on the left to highlight its locations. Select a zone to see w
 [![Papu Pesca · Pez Místico y zonas de cardúmenes / Mystical Fish and possible hotspots](docs/pesca.png)](docs/pesca.png)
 
 <a id="crafting"></a>
-## Papu Ítems · Crafting tree
+## Papu Ítems · OFFLINE
+
+**Recetario sin Internet · Offline crafting guide**
 
 Elige una receta y cambia la cantidad para recalcular todo el árbol. Pulsa un ingrediente para consultar sus fuentes, nodos y variantes. Explora cocina, alquimia, procesamiento, talleres y entrega imperial.
 
@@ -72,10 +76,16 @@ A short tag before each item name helps you spot materials, gear and exchange it
 
 **EN** · I've changed the `.loc` language files for years without any issues. I started doing this because I kept finding grammar mistakes and incorrect quest names in the translation. That's my personal experience, and I can't guarantee the same outcome for every account.
 
-> [!IMPORTANT]
-> **ES** · Antes de usar un instalador de idioma, actualiza el juego y cierra el cliente y el lanzador. Necesita Internet. Modificar archivos del cliente puede implicar sanciones. Para restaurarlos, usa la reparación oficial.  
-> **EN** · Before using a language installer, update the game and close both the client and launcher. Internet is required. Modifying client files may result in penalties. Use the official repair tool to restore them.  
-> [Aviso de Pearl Abyss · Pearl Abyss notice](https://www.sa.playblackdesert.com/es-mx/News/Detail?countryType=pt-br&groupContentNo=2579)
+> [!TIP]
+> **ES · ¿Por qué necesita Internet el instalador de idioma?**  
+> Papu automatiza la descarga que explica la [guía de Reddit de u/Shad0wtrance](https://www.reddit.com/r/blackdesertonline/comments/p8vjss/guide_all_your_bdo_language_file_needs/). Al abrirlo, consulta la versión actual y descarga los archivos `.loc` desde los servidores de Pearl Abyss. Si reemplaza un archivo, guarda una copia de seguridad en `ads`.
+>
+> Si el mantenimiento semanal restablece el idioma o los prefijos, deja que el juego se actualice, cierra el juego y el lanzador, y vuelve a ejecutar el instalador. Así te ahorras buscar, descargar y renombrar los archivos a mano.
+>
+> **EN · Why does the language installer need Internet access?**  
+> Papu automates the download described in [u/Shad0wtrance’s Reddit guide](https://www.reddit.com/r/blackdesertonline/comments/p8vjss/guide_all_your_bdo_language_file_needs/). When you run it, Papu checks the current version and downloads the `.loc` files from Pearl Abyss servers. If it replaces a file, it saves a backup in `ads`.
+>
+> If weekly maintenance resets your language or prefixes, let the game update, close the game and launcher, then run the installer again. That saves you the trouble of finding, downloading and renaming the files by hand.
 
 Los ejecutables no tienen firma digital. Puedes comprobar los ZIP con las [huellas SHA-256](docs/SHA256SUMS.txt).  
 The executables are unsigned. You can verify each ZIP against the [SHA-256 checksums](docs/SHA256SUMS.txt).
