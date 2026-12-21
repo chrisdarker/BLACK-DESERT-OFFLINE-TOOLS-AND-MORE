@@ -15,7 +15,7 @@ The installers detect the game on Steam and require Internet access. [Playing wi
 | | Herramienta · Tool | Idioma · Language | Descargar · Download | Código · Source |
 |:--:|:--|:--|:--:|:--:|
 | <img src="docs/papu-Pesca.png" width="46" alt=""> | **Papu Pesca · OFFLINE**<br>Fishing map | ES / EN / PT | **[⬇ ZIP · 233 MiB](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Pesca.zip)** | [Source ZIP](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Pesca-Source.zip) |
-| <img src="docs/papu-Items.png" width="46" alt=""> | **Papu Ítems · OFFLINE**<br>Crafting tree · v1.1.0 | ES / EN / PT | **[⬇ ZIP · 110 MiB](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Items.zip)** | [Source ZIP](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Items-Source.zip) |
+| <img src="docs/papu-Items.png" width="46" alt=""> | **Papu Ítems · OFFLINE**<br>Crafting tree · v1.1.1 | ES / EN / PT | **[⬇ ZIP · 110 MiB](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Items.zip)** | [Source ZIP](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Items-Source.zip) |
 | <img src="docs/papu-Prefijos-ES.png" width="46" alt=""> | **Prefijos · Español latino** | Español + etiquetas | **[⬇ ZIP · 40 MiB](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Prefijos-ES.zip)** | [Source ZIP](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Prefijos-ES-Source.zip) |
 | <img src="docs/papu-Prefijos-EN.png" width="46" alt=""> | **Prefijos · English** | English + tags | **[⬇ ZIP · 40 MiB](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Prefijos-EN.zip)** | [Source ZIP](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Prefijos-EN-Source.zip) |
 | <img src="docs/papu-Prefijos-PT.png" width="46" alt=""> | **Prefijos · Português** | Português + etiquetas | **[⬇ ZIP · 40 MiB](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Prefijos-PT.zip)** | [Source ZIP](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Prefijos-PT-Source.zip) |
@@ -59,9 +59,13 @@ Elige una receta y cambia la cantidad para recalcular todo el árbol. Pulsa un i
 
 Pick a recipe and change the quantity to update the entire tree. Select an ingredient to check sources, nodes and alternatives. Browse cooking, alchemy, processing, workshops and Imperial Delivery.
 
-**Novedades de Ítems 1.1.0** · En **Especiales → Tesoros** encontrarás las pociones infinitas de Ornette y Odore, las piezas del mapa, la brújula y otros tesoros. En **Equipo especial** elige Blackstar o Soberana y una ranura. Cambia de arma con los iconos al pie del árbol para ver los materiales de cada variante.
+**Novedades de Ítems 1.1.1** · En **Especiales → Tesoros** encontrarás las pociones infinitas de Ornette y Odore, las piezas del mapa, la brújula y otros tesoros. En **Equipo especial** elige Blackstar o Soberana y una ranura. Cambia de arma con los iconos al pie del árbol para ver los materiales de cada variante.
 
-**What’s new in Items 1.1.0** · Open **Specialties → Treasures** for Ornette’s and Odore’s infinite potions, map pieces, compass parts and other treasures. In **Special equipment**, select Blackstar or Sovereign and a weapon slot. Pick a weapon below the tree to see its materials.
+**What’s new in Items 1.1.1** · Open **Specialties → Treasures** for Ornette’s and Odore’s infinite potions, map pieces, compass parts and other treasures. In **Special equipment**, select Blackstar or Sovereign and a weapon slot. Pick a weapon below the tree to see its materials.
+
+**Pecera de Shimcheong** · Para llegar al máximo de 100 espacios, vacía las peceras de Shimcheong y Crio (50 cada una) y combínalas con **L → Fabricar**. Actualizamos la misión y los canjes de guantes de Dahn y zapatos de Ator.
+
+**Shim Cheong’s Fish Tank** · To reach the 100-slot limit, empty both 50-slot tanks (Shim Cheong’s and Crio’s) and combine them with **L → Manufacture**. We also updated the quest and the exchanges for Dahn’s Gloves and Ator’s Shoes.
 
 | Pociones infinitas · Infinite potions | Armas · Weapons |
 | :---: | :---: |
