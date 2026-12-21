@@ -18,7 +18,7 @@ The installers detect the game on Steam and require Internet access. [Playing wi
 
 | | Herramienta · Tool | Idioma · Language | Descargar · Download | Código · Source |
 |:--:|:--|:--|:--:|:--:|
-| <img src="docs/papu-Pesca.png" width="46" alt=""> | **Papu Pesca · OFFLINE**<br>Fishing map · v1.1.0 | ES / EN / PT | **[⬇ ZIP · 270 MiB](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Pesca.zip)** | [Source ZIP](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Pesca-Source.zip) |
+| <img src="docs/papu-Pesca.png" width="46" alt=""> | **Papu Pesca · OFFLINE**<br>Fishing map · v1.1.1 | ES / EN / PT | **[⬇ ZIP · 270 MiB](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Pesca.zip)** | [Source ZIP](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Pesca-Source.zip) |
 | <img src="docs/papu-Items.png" width="46" alt=""> | **Papu Ítems · OFFLINE**<br>Crafting tree · v1.3.0 | ES / EN / PT | **[⬇ ZIP · 151 MiB](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Items.zip)** | [Source ZIP](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Items-Source.zip) |
 | <img src="docs/papu-Prefijos-ES.png" width="46" alt=""> | **Prefijos · Español latino** | Español + etiquetas | **[⬇ ZIP · 40 MiB](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Prefijos-ES.zip)** | [Source ZIP](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Prefijos-ES-Source.zip) |
 | <img src="docs/papu-Prefijos-EN.png" width="46" alt=""> | **Prefijos · English** | English + tags | **[⬇ ZIP · 40 MiB](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Prefijos-EN.zip)** | [Source ZIP](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Prefijos-EN-Source.zip) |
@@ -46,9 +46,9 @@ I’ll try to keep them updated as needed. I usually leave out limited-time even
 <a id="fishing"></a>
 ## Papu Pesca · OFFLINE
 
-**Pesca 1.1.0** · El mapa carga las imágenes de la zona visible. Al elegir una captura, la lista conserva su posición y se actualizan las ubicaciones.
+**Pesca 1.1.1** · Elige un pez, una zona o un cardumen sin mover el mapa ni cambiar el zoom. Una flecha indica hacia dónde buscar si la referencia queda fuera de vista. Al abrir de nuevo la app, vuelves a tu última posición y escala.
 
-**Fishing 1.1.0** · The map loads images for the visible area. Selecting a catch updates its locations while keeping your place in the list.
+**Fishing 1.1.1** · Select a fish, area or hotspot without changing the map position or zoom. An arrow points toward off-screen locations. Reopening the app restores your last position and zoom.
 
 **Mapa de pesca sin Internet · Offline fishing map**
 
