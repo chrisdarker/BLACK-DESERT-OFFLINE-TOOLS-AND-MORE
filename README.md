@@ -15,7 +15,7 @@ The installers detect the game on Steam and require Internet access. [Playing wi
 | | Herramienta · Tool | Idioma · Language | Descargar · Download | Código · Source |
 |:--:|:--|:--|:--:|:--:|
 | <img src="docs/papu-Pesca.png" width="46" alt=""> | **Papu Pesca · OFFLINE**<br>Fishing map | ES / EN / PT | **[⬇ ZIP · 233 MiB](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Pesca.zip)** | [Source ZIP](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Pesca-Source.zip) |
-| <img src="docs/papu-Items.png" width="46" alt=""> | **Papu Ítems · OFFLINE**<br>Crafting tree · v1.1.1 | ES / EN / PT | **[⬇ ZIP · 110 MiB](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Items.zip)** | [Source ZIP](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Items-Source.zip) |
+| <img src="docs/papu-Items.png" width="46" alt=""> | **Papu Ítems · OFFLINE**<br>Crafting tree · v1.2.0 | ES / EN / PT | **[⬇ ZIP · 110 MiB](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Items.zip)** | [Source ZIP](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Items-Source.zip) |
 | <img src="docs/papu-Prefijos-ES.png" width="46" alt=""> | **Prefijos · Español latino** | Español + etiquetas | **[⬇ ZIP · 40 MiB](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Prefijos-ES.zip)** | [Source ZIP](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Prefijos-ES-Source.zip) |
 | <img src="docs/papu-Prefijos-EN.png" width="46" alt=""> | **Prefijos · English** | English + tags | **[⬇ ZIP · 40 MiB](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Prefijos-EN.zip)** | [Source ZIP](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Prefijos-EN-Source.zip) |
 | <img src="docs/papu-Prefijos-PT.png" width="46" alt=""> | **Prefijos · Português** | Português + etiquetas | **[⬇ ZIP · 40 MiB](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Prefijos-PT.zip)** | [Source ZIP](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Prefijos-PT-Source.zip) |
@@ -59,9 +59,21 @@ Elige una receta y cambia la cantidad para recalcular todo el árbol. Pulsa un i
 
 Pick a recipe and change the quantity to update the entire tree. Select an ingredient to check sources, nodes and alternatives. Browse cooking, alchemy, processing, workshops and Imperial Delivery.
 
-**Novedades de Ítems 1.1.1** · En **Especiales → Tesoros** encontrarás las pociones infinitas de Ornette y Odore, las piezas del mapa, la brújula y otros tesoros. En **Equipo especial** elige Blackstar o Soberana y una ranura. Cambia de arma con los iconos al pie del árbol para ver los materiales de cada variante.
+**Ítems 1.2.0** · Abre **General** para elegir una de las siete categorías. **Todo** queda arriba para buscar en el catálogo completo. Recetas muestra tres objetos por fila y Favoritos muestra cuatro. Al elegir uno, el árbol se abre a la derecha.
 
-**What’s new in Items 1.1.1** · Open **Specialties → Treasures** for Ornette’s and Odore’s infinite potions, map pieces, compass parts and other treasures. In **Special equipment**, select Blackstar or Sovereign and a weapon slot. Pick a weapon below the tree to see its materials.
+**Items 1.2.0** · Open **General** to pick one of seven categories. **All** stays at the top to search the whole catalog. Recipes shows three items per row and Favorites shows four. Select an item to see its crafting tree on the right.
+
+| Recetas · Recipes | Favoritos · Favorites |
+| :---: | :---: |
+| [![Alquimia · Alchemy](docs/items.png)](docs/items.png) | [![Favoritos · Favorites](docs/favoritos.png)](docs/favoritos.png) |
+
+**Cómo leer el contador** · Cocina agrupa 321 fórmulas en 154 resultados. Pasa el cursor sobre el contador de Cocina o Alquimia para ver cuántas listas de ingredientes distintas hay.
+
+**Reading the counter** · Cooking groups 321 formulas into 154 results. Hover over the Cooking or Alchemy counter to see how many distinct ingredient lists there are.
+
+**Tesoros y equipo** · En **Especiales → Tesoros** encontrarás las pociones infinitas de Ornette y Odore, las piezas del mapa, la brújula y otros tesoros. En **Equipo especial** elige Blackstar o Soberana y una ranura. Cambia de arma con los iconos al pie del árbol para ver los materiales de cada variante.
+
+**Treasures and equipment** · Open **Specialties → Treasures** for Ornette’s and Odore’s infinite potions, map pieces, compass parts and other treasures. In **Special equipment**, select Blackstar or Sovereign and a weapon slot. Pick a weapon below the tree to see its materials.
 
 **Pecera de Shimcheong** · Para llegar al máximo de 100 espacios, vacía las peceras de Shimcheong y Crio (50 cada una) y combínalas con **L → Fabricar**. Actualizamos la misión y los canjes de guantes de Dahn y zapatos de Ator.
 
@@ -71,7 +83,6 @@ Pick a recipe and change the quantity to update the entire tree. Select an ingre
 | :---: | :---: |
 | [![Ornette](docs/pociones.png)](docs/pociones.png) | [![Sovereign](docs/armas.png)](docs/armas.png) |
 
-[![Papu Ítems · Árbol de alquimia / Alchemy crafting tree](docs/items.png)](docs/items.png)
 
 <a id="prefixes"></a>
 ## Papu Prefijos · Item prefixes · Black Desert SA
