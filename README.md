@@ -8,14 +8,18 @@
 Abre el mapa de pesca o el recetario directamente en tu PC, incluso si no tienes Black Desert instalado. Puedes consultarlos mientras juegas o con el juego cerrado. No necesitas Steam ni Internet.  
 Open the fishing map or crafting guide directly on your PC, even if Black Desert isn’t installed. Use them while you play or when the game is closed. No Steam or Internet connection required.
 
+**Primera apertura** · Extrae el ZIP y abre el único EXE. Cada versión prepara una caché local en `%LOCALAPPDATA%\Papu` para abrir más rápido las siguientes veces. Reserva unos 335 MiB para Ítems y 445 MiB para Pesca, además del archivo descargado. Con la app cerrada, puedes borrar las carpetas `runtime-*` de versiones anteriores dentro de `papu-items` o `papu-pesca`.
+
+**First launch** · Extract the ZIP and open the single EXE. Each version caches its files under `%LOCALAPPDATA%\Papu` for faster launches. Allow about 335 MiB for Items and 445 MiB for Fishing in addition to the download. With the app closed, you can remove old `runtime-*` folders inside `papu-items` or `papu-pesca`.
+
 **Prefijos e Inglés simple · Black Desert SA (Steam)**  
 Los instaladores detectan el juego en Steam y necesitan Internet. [¿Juegas sin Steam?](#manual)  
 The installers detect the game on Steam and require Internet access. [Playing without Steam?](#manual)
 
 | | Herramienta · Tool | Idioma · Language | Descargar · Download | Código · Source |
 |:--:|:--|:--|:--:|:--:|
-| <img src="docs/papu-Pesca.png" width="46" alt=""> | **Papu Pesca · OFFLINE**<br>Fishing map | ES / EN / PT | **[⬇ ZIP · 233 MiB](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Pesca.zip)** | [Source ZIP](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Pesca-Source.zip) |
-| <img src="docs/papu-Items.png" width="46" alt=""> | **Papu Ítems · OFFLINE**<br>Crafting tree · v1.2.1 | ES / EN / PT | **[⬇ ZIP · 110 MiB](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Items.zip)** | [Source ZIP](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Items-Source.zip) |
+| <img src="docs/papu-Pesca.png" width="46" alt=""> | **Papu Pesca · OFFLINE**<br>Fishing map · v1.1.0 | ES / EN / PT | **[⬇ ZIP · 270 MiB](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Pesca.zip)** | [Source ZIP](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Pesca-Source.zip) |
+| <img src="docs/papu-Items.png" width="46" alt=""> | **Papu Ítems · OFFLINE**<br>Crafting tree · v1.3.0 | ES / EN / PT | **[⬇ ZIP · 151 MiB](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Items.zip)** | [Source ZIP](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Items-Source.zip) |
 | <img src="docs/papu-Prefijos-ES.png" width="46" alt=""> | **Prefijos · Español latino** | Español + etiquetas | **[⬇ ZIP · 40 MiB](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Prefijos-ES.zip)** | [Source ZIP](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Prefijos-ES-Source.zip) |
 | <img src="docs/papu-Prefijos-EN.png" width="46" alt=""> | **Prefijos · English** | English + tags | **[⬇ ZIP · 40 MiB](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Prefijos-EN.zip)** | [Source ZIP](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Prefijos-EN-Source.zip) |
 | <img src="docs/papu-Prefijos-PT.png" width="46" alt=""> | **Prefijos · Português** | Português + etiquetas | **[⬇ ZIP · 40 MiB](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Prefijos-PT.zip)** | [Source ZIP](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Prefijos-PT-Source.zip) |
@@ -42,6 +46,10 @@ I’ll try to keep them updated as needed. I usually leave out limited-time even
 <a id="fishing"></a>
 ## Papu Pesca · OFFLINE
 
+**Pesca 1.1.0** · El mapa carga las imágenes de la zona visible. Al elegir una captura, la lista conserva su posición y se actualizan las ubicaciones.
+
+**Fishing 1.1.0** · The map loads images for the visible area. Selecting a catch updates its locations while keeping your place in the list.
+
 **Mapa de pesca sin Internet · Offline fishing map**
 
 Busca un pez a la izquierda para ver dónde pescarlo. Selecciona una zona del mapa para consultar las capturas posibles y si necesitas caña o arpón. Los marcadores de cardúmenes indican lugares posibles. Las apariciones y las probabilidades son orientativas.
@@ -59,17 +67,17 @@ Elige una receta y cambia la cantidad para recalcular todo el árbol. Pulsa un i
 
 Pick a recipe and change the quantity to update the entire tree. Select an ingredient to check sources, nodes and alternatives. Browse cooking, alchemy, processing, workshops and Imperial Delivery.
 
-**Ítems 1.2.1** · Abre **General** para elegir una de las siete categorías. **Todo** queda arriba para buscar en el catálogo completo. Recetas muestra tres objetos por fila y Favoritos muestra cuatro. Al elegir uno, el árbol se abre a la derecha.
+**Ítems 1.3.0** · Abre **General** para elegir una de las siete categorías. **Todo** queda arriba para buscar en el catálogo completo. Recetas muestra tres objetos por fila y Favoritos muestra cuatro. Al elegir uno, el árbol se abre a la derecha.
 
-**Items 1.2.1** · Open **General** to pick one of seven categories. **All** stays at the top to search the whole catalog. Recipes shows three items per row and Favorites shows four. Select an item to see its crafting tree on the right.
+**Items 1.3.0** · Open **General** to pick one of seven categories. **All** stays at the top to search the whole catalog. Recipes shows three items per row and Favorites shows four. Select an item to see its crafting tree on the right.
 
 | Recetas · Recipes | Favoritos · Favorites |
 | :---: | :---: |
 | [![Alquimia · Alchemy](docs/items.png)](docs/items.png) | [![Favoritos · Favorites](docs/favoritos.png)](docs/favoritos.png) |
 
-**Árbol** · Al cambiar de receta se centra el resultado y se conserva el zoom. Pulsa el porcentaje para ver el árbol completo. **Todo** cierra los menús y quita los filtros.
+**Árbol** · Elige ingredientes y cambia cantidades sin volver a dibujar todo el árbol. Al cambiar de receta se centra el resultado y se conserva el zoom. Pulsa el porcentaje para ver el árbol completo. **Todo** cierra los menús y quita los filtros.
 
-**Tree** · Switching recipes centers the result and keeps your zoom level. Click the percentage to fit the whole tree. **All** closes the menus and clears filters.
+**Tree** · Select ingredients and change quantities without redrawing the entire tree. Switching recipes centers the result and keeps your zoom level. Click the percentage to fit the whole tree. **All** closes the menus and clears filters.
 
 **Cómo leer el contador** · Cocina agrupa 321 fórmulas en 154 resultados. Pasa el cursor sobre el contador de Cocina o Alquimia para ver cuántas listas de ingredientes distintas hay.
 
