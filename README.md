@@ -4,8 +4,13 @@
 
 ## Descargas directas · Direct downloads
 
-Elige una herramienta, extrae su ZIP y abre el único archivo que contiene.  
-Choose a tool, extract its ZIP and open the single file inside.
+**Papu Pesca y Papu Ítems · OFFLINE**  
+Abre el mapa de pesca o el recetario directamente en tu PC, incluso si no tienes Black Desert instalado. Puedes consultarlos mientras juegas o con el juego cerrado. No necesitas Steam ni Internet.  
+Open the fishing map or crafting guide directly on your PC, even if Black Desert isn’t installed. Use them while you play or when the game is closed. No Steam or Internet connection required.
+
+**Prefijos e Inglés simple · Black Desert SA (Steam)**  
+Los instaladores detectan el juego en Steam y necesitan Internet. [¿Juegas sin Steam?](#manual)  
+The installers detect the game on Steam and require Internet access. [Playing without Steam?](#manual)
 
 | | Herramienta · Tool | Idioma · Language | Descargar · Download | Código · Source |
 |:--:|:--|:--|:--:|:--:|
@@ -16,8 +21,7 @@ Choose a tool, extract its ZIP and open the single file inside.
 | <img src="docs/papu-Prefijos-PT.png" width="46" alt=""> | **Prefijos · Português** | Português + etiquetas | **[⬇ ZIP · 40 MiB](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Prefijos-PT.zip)** | [Source ZIP](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Prefijos-PT-Source.zip) |
 | <img src="docs/papu-Ingles-Simple.png" width="46" alt=""> | **Inglés simple · Plain English** | Sin prefijos / No tags | **[⬇ ZIP · 40 MiB](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Ingles-Simple.zip)** | [Source ZIP](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Ingles-Simple-Source.zip) |
 
-**Papu Pesca y Papu Ítems son apps independientes. Una vez descargadas, funcionan sin Internet y sin abrir el juego.** **Prefijos e Inglés simple** son instaladores opcionales para Black Desert SA que modifican archivos del cliente.  
-**Papu Fishing and Papu Items are standalone apps. Once downloaded, they work without an Internet connection or the game running.** **Prefixes and Plain English** are optional Black Desert SA installers that modify game files.
+Extrae el ZIP y abre el archivo de Papu. · Extract the ZIP and open the Papu executable.
 
 [Pesca · Fishing](#fishing) · [Ítems · Crafting](#crafting) · [Prefijos · Prefixes](#prefixes) · [Español / Português → English](#english) · [SHA-256](docs/SHA256SUMS.txt)
 
@@ -58,7 +62,7 @@ Pick a recipe and change the quantity to update the entire tree. Select an ingre
 [![Papu Ítems · Árbol de alquimia / Alchemy crafting tree](docs/items.png)](docs/items.png)
 
 <a id="prefixes"></a>
-## Papu Prefijos · Item prefixes
+## Papu Prefijos · Item prefixes · Black Desert SA
 
 La etiqueta al principio del nombre ayuda a distinguir materiales, equipo y objetos de canje. Estas capturas muestran la edición en inglés.  
 A short tag before each item name helps you spot materials, gear and exchange items. These screenshots show the English edition.
@@ -83,6 +87,22 @@ A short tag before each item name helps you spot materials, gear and exchange it
 **EN** · Switching from Spanish or Portuguese to English? Choose [Plain English](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Ingles-Simple.zip) for names without tags or [English with prefixes](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Prefijos-EN.zip) for category labels. Then select **Español** in the game. Both English versions use the Spanish language slot and replace the active Spanish edition. Portuguese uses a separate file.
 
 **PT** · Para jogar em inglês, instale **Inglés simple** ou **Prefijos EN** e selecione **Español** no jogo. Para manter o português com etiquetas, escolha **Prefijos PT**.
+
+<a id="manual"></a>
+### Sin Steam · Without Steam
+
+**ES** · Para Prefijos e Inglés simple, actualiza Black Desert SA y cierra el juego y el lanzador. Si Papu te pide la ruta, pega la carpeta que contiene `BlackDesertLauncher.exe` y pulsa **Enter**.
+
+Si ya tienes el archivo `.loc` de Papu para la misma versión de SA, abre la carpeta `ads` dentro de la instalación. Guarda una copia del original fuera del juego y reemplaza solo el archivo del mismo nombre. Los ZIP incluyen el instalador, que genera el archivo de idioma al ejecutarlo.
+
+**EN** · For Prefixes and Plain English, update Black Desert SA and close the game and launcher. If Papu asks for a path, paste the folder containing `BlackDesertLauncher.exe` and press **Enter**.
+
+If you already have a Papu `.loc` file for the same SA version, open the `ads` folder inside your game installation. Back up the original outside the game folder and replace only the file with the same name. Each language ZIP contains an installer that generates the language file when you run it.
+
+| Edición · Edition | Archivo · File | Idioma en el juego · In-game language |
+|---|---|---|
+| Prefijos ES, Prefijos EN, Inglés simple | `ads\languagedata_es.loc` | Español |
+| Prefijos PT | `ads\languagedata_pt.loc` | Português |
 
 ### Nota de Chris · A note from Chris
 
