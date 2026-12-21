@@ -15,7 +15,7 @@ The installers detect the game on Steam and require Internet access. [Playing wi
 | | Herramienta · Tool | Idioma · Language | Descargar · Download | Código · Source |
 |:--:|:--|:--|:--:|:--:|
 | <img src="docs/papu-Pesca.png" width="46" alt=""> | **Papu Pesca · OFFLINE**<br>Fishing map | ES / EN / PT | **[⬇ ZIP · 233 MiB](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Pesca.zip)** | [Source ZIP](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Pesca-Source.zip) |
-| <img src="docs/papu-Items.png" width="46" alt=""> | **Papu Ítems · OFFLINE**<br>Crafting tree · v1.2.0 | ES / EN / PT | **[⬇ ZIP · 110 MiB](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Items.zip)** | [Source ZIP](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Items-Source.zip) |
+| <img src="docs/papu-Items.png" width="46" alt=""> | **Papu Ítems · OFFLINE**<br>Crafting tree · v1.2.1 | ES / EN / PT | **[⬇ ZIP · 110 MiB](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Items.zip)** | [Source ZIP](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Items-Source.zip) |
 | <img src="docs/papu-Prefijos-ES.png" width="46" alt=""> | **Prefijos · Español latino** | Español + etiquetas | **[⬇ ZIP · 40 MiB](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Prefijos-ES.zip)** | [Source ZIP](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Prefijos-ES-Source.zip) |
 | <img src="docs/papu-Prefijos-EN.png" width="46" alt=""> | **Prefijos · English** | English + tags | **[⬇ ZIP · 40 MiB](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Prefijos-EN.zip)** | [Source ZIP](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Prefijos-EN-Source.zip) |
 | <img src="docs/papu-Prefijos-PT.png" width="46" alt=""> | **Prefijos · Português** | Português + etiquetas | **[⬇ ZIP · 40 MiB](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Prefijos-PT.zip)** | [Source ZIP](https://github.com/chrisdarker/BLACK-DESERT-OFFLINE-TOOLS-AND-MORE/releases/latest/download/Papu-Prefijos-PT-Source.zip) |
@@ -59,13 +59,17 @@ Elige una receta y cambia la cantidad para recalcular todo el árbol. Pulsa un i
 
 Pick a recipe and change the quantity to update the entire tree. Select an ingredient to check sources, nodes and alternatives. Browse cooking, alchemy, processing, workshops and Imperial Delivery.
 
-**Ítems 1.2.0** · Abre **General** para elegir una de las siete categorías. **Todo** queda arriba para buscar en el catálogo completo. Recetas muestra tres objetos por fila y Favoritos muestra cuatro. Al elegir uno, el árbol se abre a la derecha.
+**Ítems 1.2.1** · Abre **General** para elegir una de las siete categorías. **Todo** queda arriba para buscar en el catálogo completo. Recetas muestra tres objetos por fila y Favoritos muestra cuatro. Al elegir uno, el árbol se abre a la derecha.
 
-**Items 1.2.0** · Open **General** to pick one of seven categories. **All** stays at the top to search the whole catalog. Recipes shows three items per row and Favorites shows four. Select an item to see its crafting tree on the right.
+**Items 1.2.1** · Open **General** to pick one of seven categories. **All** stays at the top to search the whole catalog. Recipes shows three items per row and Favorites shows four. Select an item to see its crafting tree on the right.
 
 | Recetas · Recipes | Favoritos · Favorites |
 | :---: | :---: |
 | [![Alquimia · Alchemy](docs/items.png)](docs/items.png) | [![Favoritos · Favorites](docs/favoritos.png)](docs/favoritos.png) |
+
+**Árbol** · Al cambiar de receta se centra el resultado y se conserva el zoom. Pulsa el porcentaje para ver el árbol completo. **Todo** cierra los menús y quita los filtros.
+
+**Tree** · Switching recipes centers the result and keeps your zoom level. Click the percentage to fit the whole tree. **All** closes the menus and clears filters.
 
 **Cómo leer el contador** · Cocina agrupa 321 fórmulas en 154 resultados. Pasa el cursor sobre el contador de Cocina o Alquimia para ver cuántas listas de ingredientes distintas hay.
 
